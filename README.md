@@ -24,7 +24,7 @@ UMD Computer Science '25, minor in History.
 | [Terp Notes](https://github.com/bennytobby/terp-notes) · [live](https://terp-notes.org) | Notes, study guides and exam prep for UMD courses | Node.js, Express, MongoDB, Redis, S3, OpenAI-compatible LLMs, MCP, Playwright, Vercel |
 | [EDMS](https://github.com/bennytobby/edms) · [live](https://edms-blue.vercel.app) | Document management with roles, S3 uploads, search and previews | Node.js, Express, MongoDB, S3, JWT, Swagger, Jest |
 | [The Daily Paper](https://daily-paper-eight.vercel.app) | A newspaper built from 16 public news feeds, with page turns, a media check on each story and local events | Next.js, Postgres, Drizzle, Better Auth, Claude, Vercel |
-| [TimeCard](https://github.com/bennytobby/TimeCard) | CLI time tracker with trend charts | Python, Matplotlib |
+| [TimeCard](https://github.com/bennytobby/TimeCard) · [live](https://timecard-cli.vercel.app) | Terminal time tracker with a live dashboard you can try in the browser | Python, Textual, Pyodide, Matplotlib |
 | [Four State Planner](https://four-state-planner.vercel.app) | Plan the 43-mile Appalachian Trail challenge by daylight and pace, then compare attempts on the elevation profile | Next.js, TypeScript, OpenStreetMap, Playwright, Vercel |
 
 #### Stack
